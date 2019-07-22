@@ -1,8 +1,8 @@
-```
-Phiên bản        : v1
-Cập nhật lần cuối: 22/07/2019
-Tác giả          : Vũ Anh
-```
+| Người viết        | Vũ Anh     |
+|-------------------|------------|
+| Phiên bản         | 1.0.0      |
+| Cập nhật lần cuối | 22/07/2019 |
+
 
 Định dạng dữ liệu tách từ 
 
