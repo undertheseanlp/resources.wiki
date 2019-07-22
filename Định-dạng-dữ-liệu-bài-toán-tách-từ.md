@@ -1,3 +1,9 @@
+```
+Phiên bản        : v1
+Cập nhật lần cuối: 22/07/2019
+Tác giả          : Vũ Anh
+```
+
 Định dạng dữ liệu tách từ 
 
 * Một câu gồm nhiều từ, cách nhau bởi ký tử khoảng trắng
